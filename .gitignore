@@ -1,0 +1,17 @@
+# Python Environment
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local Vector Database (as we discussed)
+narnia_text.db/
+
+# Large Assets and Media
+*.mp4
+*.json
+exports/
+
+# Reference Data (Narnia HTML files)
+data/
+Narnia_HTML/
